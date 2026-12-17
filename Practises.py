@@ -1,16 +1,20 @@
 import requests
-#Voting eligibility check first programme
-age=18
-if age>=18:
-    print("You are eligible to vote.")
-else:
-    print("You are not eligible to vote.")
-#Prime number check second programme
-num=int(input("Enter a number: "))
-if num>1:
-    for i in range(2,num):
-        if (num%i)==0:
-            print(num,"is not a prime number")
-            break
-    else:
-        print(num,"is a prime number")
+#Challenge 1
+User_Name=input("Enter your name: ")
+User_age=input("Enter your age: ")  
+user_city=input("Enter your city: ")
+user_qualification=input("Enter your qualification: ")
+print("--------Personal Information--------")
+print("Name:", User_Name)
+print("Age:", User_age)
+print("City:", user_city)
+print("Qualification:", user_qualification)
+print("------------------------------------")
+
+#challenge 2
+import datetime
+user_birth_year=int(input())
+Current_year=datetime.datetime.now().year
+print(Current_year)
+Age=Current_year-user_birth_year
+print("Age: ",Age)
