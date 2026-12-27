@@ -25,3 +25,14 @@ print(text[0:10])
 
 #Part 4 — Extract a structured identifier
 request_id = "AI-2026-0042"
+print(request_id[0:2]) # AI
+print(request_id[3:7]) # 2026
+print(request_id[8:12]) # 0042
+
+request_id="ML-2027-0199"
+print(request_id[0:2])
+print(request_id[3:7])
+print(request_id[8:12])
+
+
+
